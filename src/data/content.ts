@@ -46,7 +46,7 @@ export const skills = [
   {
     title: "Backend & Deployment",
     icon: "server",
-    items: ["FastAPI", "REST APIs", "Docker", "Model serving", "Basic deployment concepts"]
+    items: ["FastAPI", "REST APIs", "Pydantic", "Docker", "Model serving", "Basic deployment concepts"]
   }
 ] as const;
 
@@ -72,6 +72,17 @@ export const projects = [
     github: "https://github.com/Ashishvisariya/RAG-Assistant",
     demo: "#",
     image: "/images/project-crag.svg"
+  },
+  {
+    title: "CareerOS — AI Career Operating System",
+    type: "Full-Stack AI / Career Intelligence",
+    description:
+      "Built an AI career intelligence platform combining deterministic Python skill-gap scoring with Groq LLM structured extraction and Google Gemini embeddings in ChromaDB. Supports multi-format resume parsing (PyMuPDF + Tesseract OCR fallback), transparent 5-component readiness scoring, market-prioritized learning missions, a grounded career advisor agent, and 5-dimension adaptive interview simulations served via FastAPI and modular ES JavaScript.",
+    stack: ["Python", "FastAPI", "Groq", "Gemini Embeddings", "ChromaDB", "PyMuPDF", "Pydantic", "Pytest"],
+    result: "5-axis readiness scoring · Adaptive AI interviews",
+    github: "https://github.com/Ashishvisariya/CareerOS",
+    demo: "#",
+    image: "/images/project-careeros.svg"
   },
   {
     title: "House Price Prediction",
