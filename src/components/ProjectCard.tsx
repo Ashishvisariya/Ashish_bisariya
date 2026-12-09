@@ -1,4 +1,4 @@
-import { ExternalLink, Github, ArrowUpRight } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 import { useState } from "react";
 
 type Project = {
@@ -27,15 +27,10 @@ export default function ProjectCard({ project }: { project: Project }) {
           alt=""
           className={`aspect-[16/9] w-full object-cover transition duration-700 ${hover ? "scale-105" : "scale-100"}`}
         />
-        <div className="absolute left-4 top-4 rounded-full border border-white/10 bg-[#070a13]/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[.15em] text-cyan-300 backdrop-blur">
-          {project.type}
-        </div>
-        <div className="absolute right-4 top-4 grid h-9 w-9 place-items-center rounded-full border border-white/10 bg-black/30 text-white backdrop-blur">
-          <ArrowUpRight size={16} />
-        </div>
       </div>
       <div className="p-6">
         <h3 className="font-display text-xl font-semibold text-white">{project.title}</h3>
+        <p className="mt-1 text-[10px] font-semibold uppercase tracking-[.15em] text-cyan-300">{project.type}</p>
         <p className="mt-3 text-sm leading-6 text-slate-400">{project.description}</p>
 
         <div className="mt-5 flex flex-wrap gap-2">
@@ -53,9 +48,11 @@ export default function ProjectCard({ project }: { project: Project }) {
             <a className="icon-link" href={project.github} target="_blank" rel="noreferrer" title="GitHub">
               <Github size={15} />
             </a>
-            <a className="icon-link" href={project.demo} target="_blank" rel="noreferrer" title="Live demo">
-              <ExternalLink size={15} />
-            </a>
+            {project.demo !== "#" && (
+              <a className="icon-link" href={project.demo} target="_blank" rel="noreferrer" title="Live demo">
+                <ExternalLink size={15} />
+              </a>
+            )}
           </div>
         </div>
       </div>

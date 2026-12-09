@@ -20,18 +20,18 @@ export default function About() {
         <div className="glass-panel p-7 sm:p-9">
           <div className="mb-6 text-sm font-semibold text-cyan-300">How I approach ML work</div>
           <p className="text-base leading-8 text-slate-300">
-            My focus is practical problem solving rather than simply collecting tools. I use data analysis to understand what matters, machine learning and deep learning to test ideas, NLP and transformers where language is involved, and FastAPI/Docker to move promising models toward usable applications.
+            My focus is practical problem solving rather than simply collecting tools. I use data analysis to understand what matters, machine learning and deep learning to test ideas, NLP and computer vision where language and visual patterns matter, and FastAPI/Docker to move promising models toward usable applications.
           </p>
           <p className="mt-5 text-sm leading-7 text-slate-400">
-            This portfolio intentionally leaves personal achievements, experience, metrics, and links as placeholders so only your verified information is published.
+            I build AI systems that connect experimentation with real-world impact—turning messy data into insights, reliable models, and deployment-ready solutions.
           </p>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2">
           {principles.map(([Icon, title, text]) => (
             <div key={title as string} className="glass-panel p-6 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/20">
-              <div className="mb-7 grid h-11 w-11 place-items-center rounded-xl bg-cyan-500/10 text-lg font-bold text-cyan-400 shadow-[0_0_15px_rgba(34,211,238,.15)]">
-                A
+              <div className="mb-7 grid h-11 w-11 place-items-center rounded-xl bg-cyan-500/10 text-cyan-400 shadow-[0_0_15px_rgba(34,211,238,.15)]">
+                <Icon size={18} />
               </div>
               <h3 className="font-display font-semibold text-white">{title as string}</h3>
               <p className="mt-2 text-sm leading-6 text-slate-500">{text as string}</p>

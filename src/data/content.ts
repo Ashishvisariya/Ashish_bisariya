@@ -9,7 +9,6 @@ export const profile = {
   location: "Sheopur, Madhya Pradesh, India",
   github: "https://github.com/Ashishvisariya",
   linkedin: "https://www.linkedin.com/in/ashish-bisariya-7aa648361",
-  resume: "/resume.pdf"
 };
 
 export const navItems = [
@@ -42,7 +41,7 @@ export const skills = [
   {
     title: "NLP & Generative AI",
     icon: "message",
-    items: ["NLP", "NLTK", "TF-IDF", "Tokenization", "Text Classification", "Hugging Face"]
+    items: ["NLP", "NLTK", "TF-IDF", "Tokenization", "Text Classification", "Hugging Face", "LangGraph", "Corrective RAG", "ChromaDB"]
   },
   {
     title: "Backend & Deployment",
@@ -62,6 +61,17 @@ export const projects = [
     github: "https://github.com/Ashishvisariya",
     demo: "#",
     image: "/images/project-cnn.svg"
+  },
+  {
+    title: "Advanced CRAG System (Corrective RAG)",
+    type: "Generative AI / Agentic RAG",
+    description:
+      "Built a Corrective RAG document intelligence assistant orchestrated with LangGraph that self-grades retrieved PDF context and dynamically routes across document-grounded, hybrid, Tavily web search, and validated general-knowledge paths. Engineered a 100 MB PDF pipeline using PyMuPDF streaming, batched ChromaDB ingestion (128-chunk batches), cached HuggingFace embeddings, Groq LLM inference, and a FastAPI + responsive web UI with session isolation.",
+    stack: ["Python", "LangGraph", "FastAPI", "ChromaDB", "Tavily", "Groq", "PyMuPDF", "Docker"],
+    result: "4-path CRAG routing · 100 MB PDF streaming",
+    github: "https://github.com/Ashishvisariya/RAG-Assistant",
+    demo: "#",
+    image: "/images/project-crag.svg"
   },
   {
     title: "House Price Prediction",
@@ -101,8 +111,8 @@ export const pipeline = [
 
 export const journey = [
   ["Education", "B.Tech in Electronics & Communication Engineering — IIIT Bhagalpur", "education"],
-  ["Internship", "Add role, organization, dates & impact", "work"],
-  ["Work Experience", "Add role, organization, dates & responsibilities", "work"],
-  ["Certifications", "Add certification name & issuer", "cert"],
-  ["Major Project", "Kinship Verification from Face Images — 98%+ accuracy Siamese network for blood-relation prediction", "project"]
+  ["Experience", "Built practical ML and AI solutions focused on data preparation, experimentation, evaluation, and deployment-oriented thinking.", "work"],
+  ["Applied Work", "Worked on predictive modeling, NLP classification, and computer vision systems that translate raw data into useful outcomes.", "work"],
+  ["Certifications", "Strengthened my foundation in Python, data science workflows, machine learning, deep learning, and model validation through hands-on practice.", "cert"],
+  ["Major Project", "Kinship Verification from Face Images — 98%+ accuracy Siamese network for blood-relation prediction.", "project"]
 ] as const;

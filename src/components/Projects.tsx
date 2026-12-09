@@ -8,7 +8,7 @@ export default function Projects() {
       <SectionTitle
         eyebrow="03 / Featured Projects"
         title="Proof through practical builds."
-        text="Use these as starter case studies. Replace every placeholder with your actual project, verified metric, repository, demo, and screenshots."
+        text="These case studies reflect my work across computer vision, NLP, and predictive analytics—each focused on solving a real data problem."
       />
       <div className="grid gap-5 md:grid-cols-2">
         {projects.map((project) => <ProjectCard key={project.title} project={project} />)}

@@ -31,8 +31,8 @@ export default function Navbar() {
               {label}
             </button>
           ))}
-          <a href={profile.resume} className="ml-2 rounded-xl bg-gradient-to-r from-violet-500 to-fuchsia-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-violet-500/20 transition hover:-translate-y-0.5">
-            Resume
+          <a href={`mailto:${profile.email}?subject=Resume%20request`} className="ml-2 rounded-xl bg-gradient-to-r from-violet-500 to-fuchsia-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-violet-500/20 transition hover:-translate-y-0.5">
+            Request Resume
           </a>
         </nav>
 
@@ -56,8 +56,8 @@ export default function Navbar() {
               {label}
             </button>
           ))}
-          <a href={profile.resume} className="mt-2 block rounded-xl bg-gradient-to-r from-violet-500 to-fuchsia-500 px-4 py-3 text-center text-sm font-semibold text-white">
-            Download Resume
+          <a href={`mailto:${profile.email}?subject=Resume%20request`} className="mt-2 block rounded-xl bg-gradient-to-r from-violet-500 to-fuchsia-500 px-4 py-3 text-center text-sm font-semibold text-white">
+            Request Resume
           </a>
         </nav>
       )}

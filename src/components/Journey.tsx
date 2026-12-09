@@ -9,8 +9,8 @@ export default function Journey() {
     <section id="journey" className="section-wrap">
       <SectionTitle
         eyebrow="05 / Journey"
-        title="Your story, added here."
-        text="Keep this timeline factual: education, internships, work, certifications, competitions, and major projects."
+        title="My learning and project journey."
+        text="A snapshot of my education, practical experience, and the real ML projects shaping my problem-solving approach."
       />
       <div className="relative ml-2 border-l border-white/10 pl-8 sm:ml-4 sm:pl-12">
         {journey.map(([title, desc, kind], index) => {

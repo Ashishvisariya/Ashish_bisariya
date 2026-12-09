@@ -3,11 +3,11 @@ import { profile } from "../data/content";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-screen items-center overflow-hidden pt-24">
+    <section id="home" className="relative flex min-h-screen items-start overflow-hidden pt-24">
       <div className="hero-grid" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_35%,rgba(99,102,241,.16),transparent_35%),radial-gradient(circle_at_15%_80%,rgba(34,211,238,.08),transparent_30%)]" />
 
-      <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-12 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:px-8">
         <div>
           <div className="eyebrow">Building AI solutions that make an impact</div>
           <h1 className="mt-6 max-w-4xl font-display text-5xl font-bold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-7xl">
@@ -37,8 +37,8 @@ export default function Hero() {
             <a className="social-btn" href={profile.linkedin} target="_blank" rel="noreferrer">
               <Linkedin size={17} /> LinkedIn
             </a>
-            <a className="social-btn" href={profile.resume}>
-              <FileText size={17} /> Resume
+            <a className="social-btn" href={`mailto:${profile.email}?subject=Resume%20request`}>
+              <FileText size={17} /> Request Resume
             </a>
           </div>
 

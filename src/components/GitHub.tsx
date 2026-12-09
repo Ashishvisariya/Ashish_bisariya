@@ -8,7 +8,7 @@ export default function GitHub() {
       <SectionTitle
         eyebrow="06 / GitHub"
         title="Let the code speak."
-        text="Connect your real repositories here. Statistics below intentionally remain placeholders until your profile is linked."
+        text="Explore the code behind my ML, NLP, and computer vision work across practical problem-solving projects."
       />
       <div className="glass-panel overflow-hidden">
         <div className="grid gap-8 p-7 sm:p-9 lg:grid-cols-[1.1fr_.9fr]">
@@ -18,7 +18,7 @@ export default function GitHub() {
             </div>
             <h3 className="font-display text-2xl font-semibold text-white">Explore my repositories</h3>
             <p className="mt-3 max-w-xl leading-7 text-slate-400">
-              Add your strongest notebooks, ML systems, API projects, experiments, and reusable utilities. Pin the repositories that best demonstrate your end-to-end workflow.
+              My work spans model experimentation, data pipelines, NLP, and vision-driven tasks—built to turn ideas into usable AI systems.
             </p>
             <a href={profile.github} target="_blank" rel="noreferrer" className="cta-secondary mt-6 inline-flex">
               Open GitHub <Github size={16} />
@@ -26,9 +26,9 @@ export default function GitHub() {
           </div>
           <div className="grid grid-cols-3 gap-3">
             {[
-              [GitBranch, "Repositories", "Add count"],
-              [Star, "Stars", "Add count"],
-              [Code2, "Languages", "Add stack"]
+              [GitBranch, "Projects", "ML & AI"],
+              [Star, "Focus", "NLP / CV / Data"],
+              [Code2, "Stack", "Python · SQL · PyTorch"]
             ].map(([Icon, label, value]) => (
               <div key={label as string} className="rounded-2xl border border-white/5 bg-white/[.025] p-4">
                 {typeof Icon === "function" ? <Icon size={17} className="text-cyan-300" /> : null}
